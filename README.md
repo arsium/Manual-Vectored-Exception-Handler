@@ -30,3 +30,7 @@ Sources :
 * [ClearVEH.c](https://github.com/rad9800/misc/blob/main/bypasses/ClearVeh.c)
 
 * [Fun with Exception Handlers](https://mannyfreddy.gitbook.io/ya-boy-manny)
+
+
+![W10](https://github.com/arsium/Manual-Vectored-Exception-Handler/blob/main/W10.jpg?raw=true)
+![W11](https://github.com/arsium/Manual-Vectored-Exception-Handler/blob/main/W11.jpg?raw=true)
