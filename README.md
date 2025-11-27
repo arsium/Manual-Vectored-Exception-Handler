@@ -1,6 +1,6 @@
 # Manual Vectored Exception Handler
 
-The POC here was to add manually my own VEH to the list without any dependencies (No IAT, No CRT). Since all x64 bits process use this, it gives me some interest to understand. Many exploits go through those ones too.
+The POC here was to add manually my own VEH to the list without any dependencies (No IAT, No CRT). Since all x64 bits process use this, it gives me some interest to understand. Many exploits go through those ones too. Works on Windows 10 and 11.
 
 ## Step
 
